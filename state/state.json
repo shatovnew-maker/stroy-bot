@@ -503,7 +503,13 @@
 "regulation.gov.ru|https://regulation.gov.ru/projects/173341": "2026-11-30T08:59:32.641591+00:00",
 "regulation.gov.ru|https://regulation.gov.ru/projects/173338": "2026-11-30T08:59:32.641594+00:00",
 "regulation.gov.ru|https://regulation.gov.ru/projects/173337": "2026-11-30T08:59:32.641597+00:00",
-"ФАУ ФЦС|https://faufcc.ru/press-tsentr/novosti/reestr-trebovanii-v-stroitelstve-ot-sistematizatsii-dannykh-k-avtomatizirovannoi-proverke": "2026-11-30T08:59:32.641765+00:00"
+"ФАУ ФЦС|https://faufcc.ru/press-tsentr/novosti/reestr-trebovanii-v-stroitelstve-ot-sistematizatsii-dannykh-k-avtomatizirovannoi-proverke": "2026-11-30T08:59:32.641765+00:00",
+"regulation.gov.ru|https://regulation.gov.ru/projects/173349": "2026-11-30T10:42:08.106764+00:00",
+"regulation.gov.ru|https://regulation.gov.ru/projects/173347": "2026-11-30T10:42:08.106779+00:00",
+"regulation.gov.ru|https://regulation.gov.ru/projects/173346": "2026-11-30T10:42:08.106783+00:00",
+"regulation.gov.ru|https://regulation.gov.ru/projects/173345": "2026-11-30T10:42:08.106788+00:00",
+"ФАУ ФЦС|https://faufcc.ru/press-tsentr/novosti/30-noiabria-den-gosudarstvennogo-gerba-rossiiskoi-federatsii": "2026-11-30T10:42:08.106958+00:00",
+"ФАУ ФЦС|https://faufcc.ru/press-tsentr/novosti/fau-ftss-pozdravliaet-s-dniom-materi": "2026-11-30T10:42:08.106965+00:00"
 },
 "acts": [
 {
@@ -637,6 +643,17 @@
 "date": "29.11.2026",
 "extra": "",
 "first_seen": "2026-11-30T08:59:32.641772+00:00"
+},
+{
+"key": "ФАУ ФЦС|https://faufcc.ru/press-tsentr/novosti/fau-ftss-pozdravliaet-s-dniom-materi",
+"title": "ФАУ «ФЦС» поздравляет с Днём матери!",
+"url": "https://faufcc.ru/press-tsentr/novosti/fau-ftss-pozdravliaet-s-dniom-materi",
+"source": "ФАУ ФЦС",
+"level": "federal",
+"kind": "новость",
+"date": "29.11.2026",
+"extra": "",
+"first_seen": "2026-11-30T10:42:08.106969+00:00"
 }
 ],
 "bootstrapped": [
@@ -648,7 +665,8 @@
 "alerted": [
 "regulation.gov.ru|https://regulation.gov.ru/projects/173142",
 "regulation.gov.ru|https://regulation.gov.ru/projects/173256",
-"ФАУ ФЦС|https://faufcc.ru/press-tsentr/novosti/reestr-trebovanii-v-stroitelstve-ot-sistematizatsii-dannykh-k-avtomatizirovannoi-proverke"
+"ФАУ ФЦС|https://faufcc.ru/press-tsentr/novosti/reestr-trebovanii-v-stroitelstve-ot-sistematizatsii-dannykh-k-avtomatizirovannoi-proverke",
+"ФАУ ФЦС|https://faufcc.ru/press-tsentr/novosti/fau-ftss-pozdravliaet-s-dniom-materi"
 ],
 "subscribers": {
 "1096158889": {
