@@ -562,20 +562,40 @@
 "n|минстройрассчитываетзапуститьмеханизмтэососледующегогода": "2026-11-30T22:59:30.687475+00:00",
 "n|какзаконобобщемимуществеперекроитрынокижсвокругказани": "2026-11-30T22:59:30.687479+00:00",
 "n|совфедодобрилзаконобувеличениистраховкиподолгосрочнымвкладамисчетамэскроу": "2026-11-30T22:59:30.687483+00:00",
-"regulation.gov.ru|https://regulation.gov.ru/projects/173373": "2026-12-01T07:39:04.955054+00:00"
+"regulation.gov.ru|https://regulation.gov.ru/projects/173373": "2026-12-01T07:39:04.955054+00:00",
+"regulation.gov.ru|https://regulation.gov.ru/projects/173406": "2026-12-01T11:33:56.425915+00:00",
+"regulation.gov.ru|https://regulation.gov.ru/projects/173405": "2026-12-01T11:33:56.425933+00:00",
+"regulation.gov.ru|https://regulation.gov.ru/projects/173404": "2026-12-01T11:33:56.425937+00:00",
+"regulation.gov.ru|https://regulation.gov.ru/projects/173403": "2026-12-01T11:33:56.425941+00:00",
+"regulation.gov.ru|https://regulation.gov.ru/projects/173402": "2026-12-01T11:33:56.425944+00:00",
+"regulation.gov.ru|https://regulation.gov.ru/projects/173401": "2026-12-01T11:33:56.425951+00:00",
+"regulation.gov.ru|https://regulation.gov.ru/projects/173400": "2026-12-01T11:33:56.425954+00:00",
+"regulation.gov.ru|https://regulation.gov.ru/projects/173398": "2026-12-01T11:33:56.425958+00:00",
+"regulation.gov.ru|https://regulation.gov.ru/projects/173397": "2026-12-01T11:33:56.425961+00:00",
+"regulation.gov.ru|https://regulation.gov.ru/projects/173396": "2026-12-01T11:33:56.425963+00:00",
+"regulation.gov.ru|https://regulation.gov.ru/projects/173395": "2026-12-01T11:33:56.425966+00:00",
+"regulation.gov.ru|https://regulation.gov.ru/projects/173394": "2026-12-01T11:33:56.425968+00:00",
+"regulation.gov.ru|https://regulation.gov.ru/projects/173393": "2026-12-01T11:33:56.425971+00:00",
+"regulation.gov.ru|https://regulation.gov.ru/projects/173392": "2026-12-01T11:33:56.425974+00:00",
+"regulation.gov.ru|https://regulation.gov.ru/projects/173391": "2026-12-01T11:33:56.425976+00:00",
+"regulation.gov.ru|https://regulation.gov.ru/projects/173389": "2026-12-01T11:33:56.425978+00:00",
+"regulation.gov.ru|https://regulation.gov.ru/projects/173388": "2026-12-01T11:33:56.425980+00:00",
+"regulation.gov.ru|https://regulation.gov.ru/projects/173387": "2026-12-01T11:33:56.425984+00:00",
+"regulation.gov.ru|https://regulation.gov.ru/projects/173386": "2026-12-01T11:33:56.425985+00:00",
+"regulation.gov.ru|https://regulation.gov.ru/projects/173385": "2026-12-01T11:33:56.425987+00:00",
+"regulation.gov.ru|https://regulation.gov.ru/projects/173384": "2026-12-01T11:33:56.425989+00:00",
+"regulation.gov.ru|https://regulation.gov.ru/projects/173383": "2026-12-01T11:33:56.425991+00:00",
+"regulation.gov.ru|https://regulation.gov.ru/projects/173381": "2026-12-01T11:33:56.425992+00:00",
+"regulation.gov.ru|https://regulation.gov.ru/projects/173380": "2026-12-01T11:33:56.425993+00:00",
+"regulation.gov.ru|https://regulation.gov.ru/projects/173379": "2026-12-01T11:33:56.425995+00:00",
+"regulation.gov.ru|https://regulation.gov.ru/projects/173378": "2026-12-01T11:33:56.425996+00:00",
+"regulation.gov.ru|https://regulation.gov.ru/projects/173377": "2026-12-01T11:33:56.425998+00:00",
+"regulation.gov.ru|https://regulation.gov.ru/projects/173376": "2026-12-01T11:33:56.426000+00:00",
+"regulation.gov.ru|https://regulation.gov.ru/projects/173375": "2026-12-01T11:33:56.426001+00:00",
+"regulation.gov.ru|https://regulation.gov.ru/projects/173374": "2026-12-01T11:33:56.426003+00:00",
+"regulation.gov.ru|https://regulation.gov.ru/projects/173372": "2026-12-01T11:33:56.426006+00:00"
 },
 "acts": [
-{
-"key": "regulation.gov.ru|https://regulation.gov.ru/projects/173142",
-"title": "Об особенностях управления капитальными вложениями в целях строительства (реконструкции) автомобильных дорог общего пользования федерального значения, переданных (подлежащих передаче) в доверительное управление в соответствии с Федеральным законом «О Государственной компании «Российские автомобильные дороги» и о внесении изменений в отдельные законодательные акты Российской Федерации»",
-"url": "https://regulation.gov.ru/projects/173142",
-"source": "regulation.gov.ru",
-"level": "federal",
-"kind": "\"Проект постановления Правительства Российской Федерации\"",
-"date": "24.11.2026",
-"extra": "разработчик: \"Чернышев Кирилл Андреевич\"",
-"first_seen": "2026-11-24T08:39:27.545534+00:00"
-},
 {
 "key": "regulation.gov.ru|https://regulation.gov.ru/projects/173180",
 "title": "О признании утратившими силу некоторых актов РСФСР",
@@ -707,6 +727,17 @@
 "date": "29.11.2026",
 "extra": "",
 "first_seen": "2026-11-30T10:42:08.106969+00:00"
+},
+{
+"key": "regulation.gov.ru|https://regulation.gov.ru/projects/173388",
+"title": "Об утверждении Порядка представления \nправообладателем земельного участка\nв федеральное государственное бюджетное учреждение, подведомственное Министерству сельского хозяйства Российской Федерации, результатов проведения почвенных, геоботанических и других обследований земель сельскохозяйственного назначения по заявлению правообладателя в соответствии с частью пятой статьи 15 Федерального закона «О государственном регулировании обеспечения плодородия земель сельскохозяйственного назначения»",
+"url": "https://regulation.gov.ru/projects/173388",
+"source": "regulation.gov.ru",
+"level": "federal",
+"kind": "\"Проект ведомственного акта\"",
+"date": "01.12.2026",
+"extra": "разработчик: \"Зекова Юлия Евгеньевна\"",
+"first_seen": "2026-12-01T11:33:56.425981+00:00"
 }
 ],
 "bootstrapped": [
@@ -719,7 +750,8 @@
 "regulation.gov.ru|https://regulation.gov.ru/projects/173142",
 "regulation.gov.ru|https://regulation.gov.ru/projects/173256",
 "ФАУ ФЦС|https://faufcc.ru/press-tsentr/novosti/reestr-trebovanii-v-stroitelstve-ot-sistematizatsii-dannykh-k-avtomatizirovannoi-proverke",
-"ФАУ ФЦС|https://faufcc.ru/press-tsentr/novosti/fau-ftss-pozdravliaet-s-dniom-materi"
+"ФАУ ФЦС|https://faufcc.ru/press-tsentr/novosti/fau-ftss-pozdravliaet-s-dniom-materi",
+"regulation.gov.ru|https://regulation.gov.ru/projects/173388"
 ],
 "subscribers": {
 "1096158889": {
