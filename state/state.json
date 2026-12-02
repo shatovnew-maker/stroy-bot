@@ -648,7 +648,23 @@
 "n|изменениявбеларусичтопоменяетсявжилищномкодексеикогозатронутновации": "2026-12-01T23:35:52.620106+00:00",
 "n|газовщикипостучатдваждыминстройменяетправилапроверкиплитиколонок": "2026-12-01T23:35:52.620114+00:00",
 "n|пересмотроснованийдляпостановкинаочередьидругиеновшествакакизменитсяжилищныйкодекс": "2026-12-01T23:35:52.620121+00:00",
-"regulation.gov.ru|https://regulation.gov.ru/projects/173438": "2026-12-02T07:38:52.519868+00:00"
+"regulation.gov.ru|https://regulation.gov.ru/projects/173438": "2026-12-02T07:38:52.519868+00:00",
+"regulation.gov.ru|https://regulation.gov.ru/projects/173458": "2026-12-02T11:35:33.080115+00:00",
+"regulation.gov.ru|https://regulation.gov.ru/projects/173456": "2026-12-02T11:35:33.080136+00:00",
+"regulation.gov.ru|https://regulation.gov.ru/projects/173455": "2026-12-02T11:35:33.080143+00:00",
+"regulation.gov.ru|https://regulation.gov.ru/projects/173454": "2026-12-02T11:35:33.080148+00:00",
+"regulation.gov.ru|https://regulation.gov.ru/projects/173453": "2026-12-02T11:35:33.080153+00:00",
+"regulation.gov.ru|https://regulation.gov.ru/projects/173452": "2026-12-02T11:35:33.080158+00:00",
+"regulation.gov.ru|https://regulation.gov.ru/projects/173450": "2026-12-02T11:35:33.080163+00:00",
+"regulation.gov.ru|https://regulation.gov.ru/projects/173448": "2026-12-02T11:35:33.080171+00:00",
+"regulation.gov.ru|https://regulation.gov.ru/projects/173446": "2026-12-02T11:35:33.080183+00:00",
+"regulation.gov.ru|https://regulation.gov.ru/projects/173444": "2026-12-02T11:35:33.080188+00:00",
+"regulation.gov.ru|https://regulation.gov.ru/projects/173443": "2026-12-02T11:35:33.080194+00:00",
+"regulation.gov.ru|https://regulation.gov.ru/projects/173442": "2026-12-02T11:35:33.080200+00:00",
+"regulation.gov.ru|https://regulation.gov.ru/projects/173441": "2026-12-02T11:35:33.080206+00:00",
+"regulation.gov.ru|https://regulation.gov.ru/projects/173440": "2026-12-02T11:35:33.080211+00:00",
+"regulation.gov.ru|https://regulation.gov.ru/projects/173439": "2026-12-02T11:35:33.080213+00:00",
+"regulation.gov.ru|https://regulation.gov.ru/projects/173427": "2026-12-02T11:35:33.080221+00:00"
 },
 "acts": [
 {
@@ -760,6 +776,17 @@
 "date": "01.12.2026",
 "extra": "разработчик: \"Кислякова надежда Ивановна\"",
 "first_seen": "2026-12-01T23:35:26.429443+00:00"
+},
+{
+"key": "regulation.gov.ru|https://regulation.gov.ru/projects/173448",
+"title": "Об экспертах, привлекаемых к проведению экспертизы \nпри осуществлении Федеральным агентством лесного хозяйства,  его территориальными органами, государственными учреждениями, подведомственными Федеральному агентству лесного хозяйства, видов федерального государственного контроля (надзора).",
+"url": "https://regulation.gov.ru/projects/173448",
+"source": "regulation.gov.ru",
+"level": "federal",
+"kind": "\"Проект ведомственного акта\"",
+"date": "02.12.2026",
+"extra": "разработчик: \"Захарченко Сергей\"",
+"first_seen": "2026-12-02T11:35:33.080176+00:00"
 }
 ],
 "bootstrapped": [
@@ -773,7 +800,8 @@
 "regulation.gov.ru|https://regulation.gov.ru/projects/173256",
 "ФАУ ФЦС|https://faufcc.ru/press-tsentr/novosti/reestr-trebovanii-v-stroitelstve-ot-sistematizatsii-dannykh-k-avtomatizirovannoi-proverke",
 "ФАУ ФЦС|https://faufcc.ru/press-tsentr/novosti/fau-ftss-pozdravliaet-s-dniom-materi",
-"regulation.gov.ru|https://regulation.gov.ru/projects/173388"
+"regulation.gov.ru|https://regulation.gov.ru/projects/173388",
+"regulation.gov.ru|https://regulation.gov.ru/projects/173448"
 ],
 "subscribers": {
 "1096158889": {
