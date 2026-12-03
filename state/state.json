@@ -717,20 +717,23 @@
 "n|новыезаконыдлядачников2027защитаучастковконтрольстроительстваиправанаследников": "2026-12-02T23:47:31.447473+00:00",
 "n|неподписыватьвслепуюпятьправилкоторыепомогутбизнесуизбежатьлишнихрасходовпристроительстве": "2026-12-02T23:47:31.447483+00:00",
 "regulation.gov.ru|https://regulation.gov.ru/projects/173468": "2026-12-03T07:42:07.560462+00:00",
-"regulation.gov.ru|https://regulation.gov.ru/projects/173457": "2026-12-03T07:42:07.560497+00:00"
+"regulation.gov.ru|https://regulation.gov.ru/projects/173457": "2026-12-03T07:42:07.560497+00:00",
+"regulation.gov.ru|https://regulation.gov.ru/projects/173501": "2026-12-03T11:44:51.745171+00:00",
+"regulation.gov.ru|https://regulation.gov.ru/projects/173500": "2026-12-03T11:44:51.745192+00:00",
+"regulation.gov.ru|https://regulation.gov.ru/projects/173498": "2026-12-03T11:44:51.745197+00:00",
+"regulation.gov.ru|https://regulation.gov.ru/projects/173497": "2026-12-03T11:44:51.745202+00:00",
+"regulation.gov.ru|https://regulation.gov.ru/projects/173496": "2026-12-03T11:44:51.745206+00:00",
+"regulation.gov.ru|https://regulation.gov.ru/projects/173495": "2026-12-03T11:44:51.745209+00:00",
+"regulation.gov.ru|https://regulation.gov.ru/projects/173494": "2026-12-03T11:44:51.745211+00:00",
+"regulation.gov.ru|https://regulation.gov.ru/projects/173491": "2026-12-03T11:44:51.745214+00:00",
+"regulation.gov.ru|https://regulation.gov.ru/projects/173489": "2026-12-03T11:44:51.745216+00:00",
+"regulation.gov.ru|https://regulation.gov.ru/projects/173488": "2026-12-03T11:44:51.745218+00:00",
+"regulation.gov.ru|https://regulation.gov.ru/projects/173486": "2026-12-03T11:44:51.745219+00:00",
+"regulation.gov.ru|https://regulation.gov.ru/projects/173471": "2026-12-03T11:44:51.745226+00:00",
+"ФАУ ФЦС|https://faufcc.ru/press-tsentr/novosti/rostekh-sozdal-kompleks-dlia-tusheniia-vysotnykh-pozharov-bez-opasnosti-dlia-spasatelei": "2026-12-03T11:44:51.745372+00:00",
+"ФАУ ФЦС|https://faufcc.ru/press-tsentr/novosti/fau-ftss-prinial-uchastie-v-rabote-qube-expo": "2026-12-03T11:44:51.745376+00:00"
 },
 "acts": [
-{
-"key": "regulation.gov.ru|https://regulation.gov.ru/projects/173256",
-"title": "Приказ Минкультуры России «Об утверждении требований к осуществлению деятельности и градостроительному регламенту в границах территории объекта культурного наследия (памятника истории и культуры) народов Российской Федерации федерального значения – достопримечательное место «Есенинская Русь – место, связанное с жизнью и творчеством поэта \nС.А. Есенина», конец XIX – начало XX вв., расположенного по адресу: Рязанская область, Рыбновский район, Рязанский район, г. Рязань»",
-"url": "https://regulation.gov.ru/projects/173256",
-"source": "regulation.gov.ru",
-"level": "federal",
-"kind": "\"Проект ведомственного акта\"",
-"date": "26.11.2026",
-"extra": "разработчик: \"Заиграева Ирина Николаевна\"",
-"first_seen": "2026-11-26T10:28:03.273381+00:00"
-},
 {
 "key": "regulation.gov.ru|https://regulation.gov.ru/projects/173277",
 "title": "Об утверждении Порядка получения статуса эксперта, привлекаемого Федеральной службой по надзору в сфере здравоохранения (территориальными органами Федеральной службы по надзору в сфере здравоохранения) к осуществлению экспертизы в целях федерального государственного контроля (надзора) в сфере охраны здоровья, порядка формирования, ведения реестра экспертов и\nполучения сведений из него",
@@ -840,6 +843,17 @@
 "date": "02.12.2026",
 "extra": "разработчик: \"Шершнева Дарья Алексеевна\"",
 "first_seen": "2026-12-02T23:47:06.393362+00:00"
+},
+{
+"key": "ФАУ ФЦС|https://faufcc.ru/press-tsentr/novosti/fau-ftss-prinial-uchastie-v-rabote-qube-expo",
+"title": "ФАУ «ФЦС» принял участие в работе QUBE Expo",
+"url": "https://faufcc.ru/press-tsentr/novosti/fau-ftss-prinial-uchastie-v-rabote-qube-expo",
+"source": "ФАУ ФЦС",
+"level": "federal",
+"kind": "новость",
+"date": "02.12.2026",
+"extra": "",
+"first_seen": "2026-12-03T11:44:51.745377+00:00"
 }
 ],
 "bootstrapped": [
@@ -854,7 +868,8 @@
 "ФАУ ФЦС|https://faufcc.ru/press-tsentr/novosti/reestr-trebovanii-v-stroitelstve-ot-sistematizatsii-dannykh-k-avtomatizirovannoi-proverke",
 "ФАУ ФЦС|https://faufcc.ru/press-tsentr/novosti/fau-ftss-pozdravliaet-s-dniom-materi",
 "regulation.gov.ru|https://regulation.gov.ru/projects/173388",
-"regulation.gov.ru|https://regulation.gov.ru/projects/173448"
+"regulation.gov.ru|https://regulation.gov.ru/projects/173448",
+"ФАУ ФЦС|https://faufcc.ru/press-tsentr/novosti/fau-ftss-prinial-uchastie-v-rabote-qube-expo"
 ],
 "subscribers": {
 "1096158889": {
