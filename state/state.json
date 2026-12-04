@@ -787,7 +787,8 @@
 "n|минстройпредлагаетзафиксироватьдатупроверкиобъектанасоответствиеври": "2026-12-03T23:35:11.271247+00:00",
 "n|правило70на30новыетребованиякфинансированиюстроительства": "2026-12-03T23:35:11.271253+00:00",
 "n|комитетсенатапредварительнообсудилизменениявградостроительныйкодекс": "2026-12-03T23:35:11.271258+00:00",
-"n|доработанзаконопроектопродажеизъятыхпоантикоррупционнымделамучастковподзастройку": "2026-12-03T23:35:11.271262+00:00"
+"n|доработанзаконопроектопродажеизъятыхпоантикоррупционнымделамучастковподзастройку": "2026-12-03T23:35:11.271262+00:00",
+"ФАУ ФЦС|https://faufcc.ru/press-tsentr/novosti/napravleniia-razvitiia-tekhnicheskogo-regulirovaniia-obsudili-na-qube-expo": "2026-12-04T06:22:44.176650+00:00"
 },
 "acts": [
 {
@@ -921,6 +922,17 @@
 "date": "02.12.2026",
 "extra": "",
 "first_seen": "2026-12-03T23:34:41.130975+00:00"
+},
+{
+"key": "ФАУ ФЦС|https://faufcc.ru/press-tsentr/novosti/napravleniia-razvitiia-tekhnicheskogo-regulirovaniia-obsudili-na-qube-expo",
+"title": "Направления развития технического регулирования обсудили на QUBE-EXPO",
+"url": "https://faufcc.ru/press-tsentr/novosti/napravleniia-razvitiia-tekhnicheskogo-regulirovaniia-obsudili-na-qube-expo",
+"source": "ФАУ ФЦС",
+"level": "federal",
+"kind": "новость",
+"date": "03.12.2026",
+"extra": "",
+"first_seen": "2026-12-04T06:22:44.176665+00:00"
 }
 ],
 "bootstrapped": [
@@ -936,7 +948,8 @@
 "ФАУ ФЦС|https://faufcc.ru/press-tsentr/novosti/fau-ftss-pozdravliaet-s-dniom-materi",
 "regulation.gov.ru|https://regulation.gov.ru/projects/173388",
 "regulation.gov.ru|https://regulation.gov.ru/projects/173448",
-"ФАУ ФЦС|https://faufcc.ru/press-tsentr/novosti/fau-ftss-prinial-uchastie-v-rabote-qube-expo"
+"ФАУ ФЦС|https://faufcc.ru/press-tsentr/novosti/fau-ftss-prinial-uchastie-v-rabote-qube-expo",
+"ФАУ ФЦС|https://faufcc.ru/press-tsentr/novosti/napravleniia-razvitiia-tekhnicheskogo-regulirovaniia-obsudili-na-qube-expo"
 ],
 "subscribers": {
 "1096158889": {
