@@ -871,20 +871,14 @@
 "n|аналитикисравнилистоимостьжильявкурортныхгородахроссии": "2026-12-06T22:38:00.954589+00:00",
 "n|дальнийвостокстроитметанольныйпояссприцеломнакитай": "2026-12-06T22:38:00.954597+00:00",
 "n|платежизажкхвырастутдо205какиеизмененияждутроссиянс2027года": "2026-12-06T22:38:00.954605+00:00",
-"regulation.gov.ru|https://regulation.gov.ru/projects/173580": "2026-12-07T06:40:42.164520+00:00"
+"regulation.gov.ru|https://regulation.gov.ru/projects/173580": "2026-12-07T06:40:42.164520+00:00",
+"regulation.gov.ru|https://regulation.gov.ru/projects/173587": "2026-12-07T08:59:32.359996+00:00",
+"regulation.gov.ru|https://regulation.gov.ru/projects/173585": "2026-12-07T08:59:32.360021+00:00",
+"regulation.gov.ru|https://regulation.gov.ru/projects/173582": "2026-12-07T08:59:32.360024+00:00",
+"regulation.gov.ru|https://regulation.gov.ru/projects/173530": "2026-12-07T08:59:32.360041+00:00",
+"ФАУ ФЦС|https://faufcc.ru/press-tsentr/novosti/vladimir-kalinkin-rasskazal-o-rossiiskom-opyte-tekhnicheskogo-regulirovaniia-i-vnedreniia-novykh-tekhnologii-i-materialov-v-stroitelstve": "2026-12-07T08:59:32.360183+00:00"
 },
 "acts": [
-{
-"key": "ФАУ ФЦС|https://faufcc.ru/press-tsentr/novosti/reestr-trebovanii-v-stroitelstve-ot-sistematizatsii-dannykh-k-avtomatizirovannoi-proverke",
-"title": "Реестр требований в строительстве: от систематизации данных к автоматизированной проверке",
-"url": "https://faufcc.ru/press-tsentr/novosti/reestr-trebovanii-v-stroitelstve-ot-sistematizatsii-dannykh-k-avtomatizirovannoi-proverke",
-"source": "ФАУ ФЦС",
-"level": "federal",
-"kind": "новость",
-"date": "29.11.2026",
-"extra": "",
-"first_seen": "2026-11-30T08:59:32.641772+00:00"
-},
 {
 "key": "ФАУ ФЦС|https://faufcc.ru/press-tsentr/novosti/fau-ftss-pozdravliaet-s-dniom-materi",
 "title": "ФАУ «ФЦС» поздравляет с Днём матери!",
@@ -1016,6 +1010,17 @@
 "date": "04.12.2026",
 "extra": "разработчик: \"ЕРОХИНА НАТАЛЬЯ ВЛАДИМИРОВНА\"",
 "first_seen": "2026-12-04T22:47:28.630027+00:00"
+},
+{
+"key": "ФАУ ФЦС|https://faufcc.ru/press-tsentr/novosti/vladimir-kalinkin-rasskazal-o-rossiiskom-opyte-tekhnicheskogo-regulirovaniia-i-vnedreniia-novykh-tekhnologii-i-materialov-v-stroitelstve",
+"title": "Владимир Калинкин рассказал о российском опыте технического регулирования и внедрения новых технологий и материалов в строительстве",
+"url": "https://faufcc.ru/press-tsentr/novosti/vladimir-kalinkin-rasskazal-o-rossiiskom-opyte-tekhnicheskogo-regulirovaniia-i-vnedreniia-novykh-tekhnologii-i-materialov-v-stroitelstve",
+"source": "ФАУ ФЦС",
+"level": "federal",
+"kind": "новость",
+"date": "06.12.2026",
+"extra": "",
+"first_seen": "2026-12-07T08:59:32.360185+00:00"
 }
 ],
 "bootstrapped": [
@@ -1032,7 +1037,8 @@
 "regulation.gov.ru|https://regulation.gov.ru/projects/173388",
 "regulation.gov.ru|https://regulation.gov.ru/projects/173448",
 "ФАУ ФЦС|https://faufcc.ru/press-tsentr/novosti/fau-ftss-prinial-uchastie-v-rabote-qube-expo",
-"ФАУ ФЦС|https://faufcc.ru/press-tsentr/novosti/napravleniia-razvitiia-tekhnicheskogo-regulirovaniia-obsudili-na-qube-expo"
+"ФАУ ФЦС|https://faufcc.ru/press-tsentr/novosti/napravleniia-razvitiia-tekhnicheskogo-regulirovaniia-obsudili-na-qube-expo",
+"ФАУ ФЦС|https://faufcc.ru/press-tsentr/novosti/vladimir-kalinkin-rasskazal-o-rossiiskom-opyte-tekhnicheskogo-regulirovaniia-i-vnedreniia-novykh-tekhnologii-i-materialov-v-stroitelstve"
 ],
 "subscribers": {
 "1096158889": {
