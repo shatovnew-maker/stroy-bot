@@ -950,7 +950,18 @@
 "regulation.gov.ru|https://regulation.gov.ru/projects/173648": "2026-12-08T08:41:42.539792+00:00",
 "regulation.gov.ru|https://regulation.gov.ru/projects/173647": "2026-12-08T08:41:42.539794+00:00",
 "regulation.gov.ru|https://regulation.gov.ru/projects/173646": "2026-12-08T08:41:42.539796+00:00",
-"regulation.gov.ru|https://regulation.gov.ru/projects/173645": "2026-12-08T08:41:42.539799+00:00"
+"regulation.gov.ru|https://regulation.gov.ru/projects/173645": "2026-12-08T08:41:42.539799+00:00",
+"regulation.gov.ru|https://regulation.gov.ru/projects/173663": "2026-12-08T10:27:22.412453+00:00",
+"regulation.gov.ru|https://regulation.gov.ru/projects/173662": "2026-12-08T10:27:22.412474+00:00",
+"regulation.gov.ru|https://regulation.gov.ru/projects/173661": "2026-12-08T10:27:22.412477+00:00",
+"regulation.gov.ru|https://regulation.gov.ru/projects/173659": "2026-12-08T10:27:22.412480+00:00",
+"regulation.gov.ru|https://regulation.gov.ru/projects/173658": "2026-12-08T10:27:22.412482+00:00",
+"regulation.gov.ru|https://regulation.gov.ru/projects/173656": "2026-12-08T10:27:22.412485+00:00",
+"regulation.gov.ru|https://regulation.gov.ru/projects/173655": "2026-12-08T10:27:22.412487+00:00",
+"regulation.gov.ru|https://regulation.gov.ru/projects/173654": "2026-12-08T10:27:22.412489+00:00",
+"regulation.gov.ru|https://regulation.gov.ru/projects/173653": "2026-12-08T10:27:22.412492+00:00",
+"regulation.gov.ru|https://regulation.gov.ru/projects/173627": "2026-12-08T10:27:22.412504+00:00",
+"regulation.gov.ru|https://regulation.gov.ru/projects/173609": "2026-12-08T10:27:22.412515+00:00"
 },
 "acts": [
 {
@@ -1117,6 +1128,17 @@
 "date": "07.12.2026",
 "extra": "разработчик: \"Кондауров Дмитрий Владимирович\"",
 "first_seen": "2026-12-07T22:52:48.323553+00:00"
+},
+{
+"key": "regulation.gov.ru|https://regulation.gov.ru/projects/173627",
+"title": "О внесении изменения в статью 45 Градостроительного кодекса Российской Федерации",
+"url": "https://regulation.gov.ru/projects/173627",
+"source": "regulation.gov.ru",
+"level": "federal",
+"kind": "\"Проект федерального закона\"",
+"date": "07.12.2026",
+"extra": "разработчик: \"Шершнева Дарья Алексеевна\"",
+"first_seen": "2026-12-08T10:27:22.412507+00:00"
 }
 ],
 "bootstrapped": [
@@ -1134,7 +1156,8 @@
 "regulation.gov.ru|https://regulation.gov.ru/projects/173448",
 "ФАУ ФЦС|https://faufcc.ru/press-tsentr/novosti/fau-ftss-prinial-uchastie-v-rabote-qube-expo",
 "ФАУ ФЦС|https://faufcc.ru/press-tsentr/novosti/napravleniia-razvitiia-tekhnicheskogo-regulirovaniia-obsudili-na-qube-expo",
-"ФАУ ФЦС|https://faufcc.ru/press-tsentr/novosti/vladimir-kalinkin-rasskazal-o-rossiiskom-opyte-tekhnicheskogo-regulirovaniia-i-vnedreniia-novykh-tekhnologii-i-materialov-v-stroitelstve"
+"ФАУ ФЦС|https://faufcc.ru/press-tsentr/novosti/vladimir-kalinkin-rasskazal-o-rossiiskom-opyte-tekhnicheskogo-regulirovaniia-i-vnedreniia-novykh-tekhnologii-i-materialov-v-stroitelstve",
+"regulation.gov.ru|https://regulation.gov.ru/projects/173627"
 ],
 "subscribers": {
 "1096158889": {
