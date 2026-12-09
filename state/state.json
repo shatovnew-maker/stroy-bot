@@ -1030,7 +1030,21 @@
 "n|молодежьпривлекаютвстроительствостудентамрассказалиокрупныхпроектах": "2026-12-08T22:49:27.766239+00:00",
 "n|арендамалогабаритныхквартирподешевелавбольшинствекрупныхгородовроссии": "2026-12-08T22:49:27.766246+00:00",
 "n|панковобъяснилкакпоправкивзаконизменяттемпыстроительствавобласти": "2026-12-08T22:49:27.766252+00:00",
-"n|изменениявстроительномзаконодательствес30ноябряпо6декабрядайджестерз": "2026-12-08T22:49:27.766259+00:00"
+"n|изменениявстроительномзаконодательствес30ноябряпо6декабрядайджестерз": "2026-12-08T22:49:27.766259+00:00",
+"regulation.gov.ru|https://regulation.gov.ru/projects/173720": "2026-12-09T09:23:16.854392+00:00",
+"regulation.gov.ru|https://regulation.gov.ru/projects/173719": "2026-12-09T09:23:16.854410+00:00",
+"regulation.gov.ru|https://regulation.gov.ru/projects/173718": "2026-12-09T09:23:16.854414+00:00",
+"regulation.gov.ru|https://regulation.gov.ru/projects/173717": "2026-12-09T09:23:16.854416+00:00",
+"regulation.gov.ru|https://regulation.gov.ru/projects/173716": "2026-12-09T09:23:16.854419+00:00",
+"regulation.gov.ru|https://regulation.gov.ru/projects/173714": "2026-12-09T09:23:16.854421+00:00",
+"regulation.gov.ru|https://regulation.gov.ru/projects/173712": "2026-12-09T09:23:16.854426+00:00",
+"regulation.gov.ru|https://regulation.gov.ru/projects/173711": "2026-12-09T09:23:16.854429+00:00",
+"regulation.gov.ru|https://regulation.gov.ru/projects/173710": "2026-12-09T09:23:16.854431+00:00",
+"regulation.gov.ru|https://regulation.gov.ru/projects/173709": "2026-12-09T09:23:16.854435+00:00",
+"regulation.gov.ru|https://regulation.gov.ru/projects/173708": "2026-12-09T09:23:16.854437+00:00",
+"regulation.gov.ru|https://regulation.gov.ru/projects/173707": "2026-12-09T09:23:16.854440+00:00",
+"regulation.gov.ru|https://regulation.gov.ru/projects/173706": "2026-12-09T09:23:16.854441+00:00",
+"ФАУ ФЦС|https://faufcc.ru/press-tsentr/novosti/9-dekabria-den-geroev-otechestva-v-rossii": "2026-12-09T09:23:16.854590+00:00"
 },
 "acts": [
 {
@@ -1263,6 +1277,17 @@
 "date": "08.12.2026",
 "extra": "разработчик: \"Гусаров Максим Константинович\"",
 "first_seen": "2026-12-08T22:48:50.220318+00:00"
+},
+{
+"key": "regulation.gov.ru|https://regulation.gov.ru/projects/173714",
+"title": "О внесении изменений в классификатор видов разрешенного использования земельных участков, утвержденный приказом Федеральной службы государственной регистрации, кадастра и картографии от 10 ноября 2020 г. № П/0412",
+"url": "https://regulation.gov.ru/projects/173714",
+"source": "regulation.gov.ru",
+"level": "federal",
+"kind": "\"Проект ведомственного акта\"",
+"date": "09.12.2026",
+"extra": "разработчик: \"Обыденникова Елизавета Андреевна\"",
+"first_seen": "2026-12-09T09:23:16.854423+00:00"
 }
 ],
 "bootstrapped": [
@@ -1281,7 +1306,8 @@
 "ФАУ ФЦС|https://faufcc.ru/press-tsentr/novosti/fau-ftss-prinial-uchastie-v-rabote-qube-expo",
 "ФАУ ФЦС|https://faufcc.ru/press-tsentr/novosti/napravleniia-razvitiia-tekhnicheskogo-regulirovaniia-obsudili-na-qube-expo",
 "ФАУ ФЦС|https://faufcc.ru/press-tsentr/novosti/vladimir-kalinkin-rasskazal-o-rossiiskom-opyte-tekhnicheskogo-regulirovaniia-i-vnedreniia-novykh-tekhnologii-i-materialov-v-stroitelstve",
-"regulation.gov.ru|https://regulation.gov.ru/projects/173627"
+"regulation.gov.ru|https://regulation.gov.ru/projects/173627",
+"regulation.gov.ru|https://regulation.gov.ru/projects/173714"
 ],
 "subscribers": {
 "1096158889": {
