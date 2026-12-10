@@ -1101,17 +1101,6 @@
 },
 "acts": [
 {
-"key": "regulation.gov.ru|https://regulation.gov.ru/projects/173464",
-"title": "О внесении изменений \nв Градостроительный кодекс Российской Федерации",
-"url": "https://regulation.gov.ru/projects/173464",
-"source": "regulation.gov.ru",
-"level": "federal",
-"kind": "\"Проект федерального закона\"",
-"date": "02.12.2026",
-"extra": "разработчик: \"Шершнева Дарья Алексеевна\"",
-"first_seen": "2026-12-02T23:47:06.393362+00:00"
-},
-{
 "key": "ФАУ ФЦС|https://faufcc.ru/press-tsentr/novosti/fau-ftss-prinial-uchastie-v-rabote-qube-expo",
 "title": "ФАУ «ФЦС» принял участие в работе QUBE Expo",
 "url": "https://faufcc.ru/press-tsentr/novosti/fau-ftss-prinial-uchastie-v-rabote-qube-expo",
