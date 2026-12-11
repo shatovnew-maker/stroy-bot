@@ -1153,39 +1153,6 @@
 },
 "acts": [
 {
-"key": "regulation.gov.ru|https://regulation.gov.ru/projects/173509",
-"title": "Об экспертах, привлекаемых к проведению экспертизы \nпри осуществлении Федеральным агентством лесного хозяйства, его территориальными органами, государственными учреждениями, подведомственными Федеральному агентству лесного хозяйства, видов федерального государственного контроля (надзора)",
-"url": "https://regulation.gov.ru/projects/173509",
-"source": "regulation.gov.ru",
-"level": "federal",
-"kind": "\"Проект ведомственного акта\"",
-"date": "03.12.2026",
-"extra": "разработчик: \"МАЛЫШЕВА НАТАЛЬЯ ДАНИИЛОВНА\"",
-"first_seen": "2026-12-03T23:34:41.130783+00:00"
-},
-{
-"key": "regulation.gov.ru|https://regulation.gov.ru/projects/173506",
-"title": "Об утверждении Административного регламента Министерства сельского хозяйства Российской Федерации по предоставлению государственной услуги «Аттестация экспертов федерального государственного бюджетного учреждения по проведению экспертизы лекарственных средств для ветеринарного применения»",
-"url": "https://regulation.gov.ru/projects/173506",
-"source": "regulation.gov.ru",
-"level": "federal",
-"kind": "\"Проект ведомственного акта\"",
-"date": "03.12.2026",
-"extra": "разработчик: \"ХУДОЯН ГЕОРГИЙ НОДАРОВИЧ\"",
-"first_seen": "2026-12-03T23:34:41.130806+00:00"
-},
-{
-"key": "ФАУ ФЦС|https://faufcc.ru/press-tsentr/novosti/na-zasedanii-tk-465-stroitelstvo-obsudili-podgotovku-parametricheskikh-svodov-pravil",
-"title": "На заседании ТК 465 «Строительство» обсудили подготовку параметрических сводов правил",
-"url": "https://faufcc.ru/press-tsentr/novosti/na-zasedanii-tk-465-stroitelstvo-obsudili-podgotovku-parametricheskikh-svodov-pravil",
-"source": "ФАУ ФЦС",
-"level": "federal",
-"kind": "новость",
-"date": "02.12.2026",
-"extra": "",
-"first_seen": "2026-12-03T23:34:41.130975+00:00"
-},
-{
 "key": "ФАУ ФЦС|https://faufcc.ru/press-tsentr/novosti/napravleniia-razvitiia-tekhnicheskogo-regulirovaniia-obsudili-na-qube-expo",
 "title": "Направления развития технического регулирования обсудили на QUBE-EXPO",
 "url": "https://faufcc.ru/press-tsentr/novosti/napravleniia-razvitiia-tekhnicheskogo-regulirovaniia-obsudili-na-qube-expo",
