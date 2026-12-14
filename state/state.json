@@ -1274,20 +1274,17 @@
 "n|вторичкаобогналапервичкупоростуцен": "2026-12-13T22:56:08.999551+00:00",
 "n|десяткипроектовдлястроительстважильяпрорабатываютвприамурье": "2026-12-13T22:56:08.999557+00:00",
 "regulation.gov.ru|https://regulation.gov.ru/projects/173841": "2026-12-14T07:21:59.696467+00:00",
-"ФАУ ФЦС|https://faufcc.ru/press-tsentr/novosti/ministr-stroitelstva-i-zhkkh-rf-irek-faizullin-pozdravliaet-s-dnem-konstitutsii": "2026-12-14T07:21:59.696677+00:00"
+"ФАУ ФЦС|https://faufcc.ru/press-tsentr/novosti/ministr-stroitelstva-i-zhkkh-rf-irek-faizullin-pozdravliaet-s-dnem-konstitutsii": "2026-12-14T07:21:59.696677+00:00",
+"regulation.gov.ru|https://regulation.gov.ru/projects/173850": "2026-12-14T09:52:27.856736+00:00",
+"regulation.gov.ru|https://regulation.gov.ru/projects/173849": "2026-12-14T09:52:27.856752+00:00",
+"regulation.gov.ru|https://regulation.gov.ru/projects/173848": "2026-12-14T09:52:27.856755+00:00",
+"regulation.gov.ru|https://regulation.gov.ru/projects/173847": "2026-12-14T09:52:27.856758+00:00",
+"regulation.gov.ru|https://regulation.gov.ru/projects/173846": "2026-12-14T09:52:27.856761+00:00",
+"regulation.gov.ru|https://regulation.gov.ru/projects/173845": "2026-12-14T09:52:27.856764+00:00",
+"regulation.gov.ru|https://regulation.gov.ru/projects/173844": "2026-12-14T09:52:27.856766+00:00",
+"regulation.gov.ru|https://regulation.gov.ru/projects/173842": "2026-12-14T09:52:27.856767+00:00"
 },
 "acts": [
-{
-"key": "ФАУ ФЦС|https://faufcc.ru/press-tsentr/novosti/vladimir-kalinkin-rasskazal-o-rossiiskom-opyte-tekhnicheskogo-regulirovaniia-i-vnedreniia-novykh-tekhnologii-i-materialov-v-stroitelstve",
-"title": "Владимир Калинкин рассказал о российском опыте технического регулирования и внедрения новых технологий и материалов в строительстве",
-"url": "https://faufcc.ru/press-tsentr/novosti/vladimir-kalinkin-rasskazal-o-rossiiskom-opyte-tekhnicheskogo-regulirovaniia-i-vnedreniia-novykh-tekhnologii-i-materialov-v-stroitelstve",
-"source": "ФАУ ФЦС",
-"level": "federal",
-"kind": "новость",
-"date": "06.12.2026",
-"extra": "",
-"first_seen": "2026-12-07T08:59:32.360185+00:00"
-},
 {
 "key": "regulation.gov.ru|https://regulation.gov.ru/projects/173618",
 "title": "Об утверждении профессионального стандарта «Инженер-экономист машиностроительной организации»",
