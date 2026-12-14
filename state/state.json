@@ -1272,7 +1272,9 @@
 "n|вчегдомынезавершилистроительствожильядляработниковсела": "2026-12-13T22:56:08.999538+00:00",
 "n|вроссиипредложилидаватьквартирыспециалистамготовымпереехатьнадальнийвосток": "2026-12-13T22:56:08.999544+00:00",
 "n|вторичкаобогналапервичкупоростуцен": "2026-12-13T22:56:08.999551+00:00",
-"n|десяткипроектовдлястроительстважильяпрорабатываютвприамурье": "2026-12-13T22:56:08.999557+00:00"
+"n|десяткипроектовдлястроительстважильяпрорабатываютвприамурье": "2026-12-13T22:56:08.999557+00:00",
+"regulation.gov.ru|https://regulation.gov.ru/projects/173841": "2026-12-14T07:21:59.696467+00:00",
+"ФАУ ФЦС|https://faufcc.ru/press-tsentr/novosti/ministr-stroitelstva-i-zhkkh-rf-irek-faizullin-pozdravliaet-s-dnem-konstitutsii": "2026-12-14T07:21:59.696677+00:00"
 },
 "acts": [
 {
@@ -1483,6 +1485,17 @@
 "date": "10.12.2026",
 "extra": "",
 "first_seen": "2026-12-11T22:57:02.825922+00:00"
+},
+{
+"key": "ФАУ ФЦС|https://faufcc.ru/press-tsentr/novosti/ministr-stroitelstva-i-zhkkh-rf-irek-faizullin-pozdravliaet-s-dnem-konstitutsii",
+"title": "Министр строительства и ЖКХ РФ Ирек Файзуллин поздравляет с Днем конституции:",
+"url": "https://faufcc.ru/press-tsentr/novosti/ministr-stroitelstva-i-zhkkh-rf-irek-faizullin-pozdravliaet-s-dnem-konstitutsii",
+"source": "ФАУ ФЦС",
+"level": "federal",
+"kind": "новость",
+"date": "11.12.2026",
+"extra": "",
+"first_seen": "2026-12-14T07:21:59.696681+00:00"
 }
 ],
 "bootstrapped": [
@@ -1502,7 +1515,8 @@
 "ФАУ ФЦС|https://faufcc.ru/press-tsentr/novosti/napravleniia-razvitiia-tekhnicheskogo-regulirovaniia-obsudili-na-qube-expo",
 "ФАУ ФЦС|https://faufcc.ru/press-tsentr/novosti/vladimir-kalinkin-rasskazal-o-rossiiskom-opyte-tekhnicheskogo-regulirovaniia-i-vnedreniia-novykh-tekhnologii-i-materialov-v-stroitelstve",
 "regulation.gov.ru|https://regulation.gov.ru/projects/173627",
-"regulation.gov.ru|https://regulation.gov.ru/projects/173714"
+"regulation.gov.ru|https://regulation.gov.ru/projects/173714",
+"ФАУ ФЦС|https://faufcc.ru/press-tsentr/novosti/ministr-stroitelstva-i-zhkkh-rf-irek-faizullin-pozdravliaet-s-dnem-konstitutsii"
 ],
 "subscribers": {
 "1096158889": {
