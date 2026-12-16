@@ -1399,20 +1399,12 @@
 "regulation.gov.ru|https://regulation.gov.ru/projects/173934": "2026-12-16T08:16:02.399549+00:00",
 "regulation.gov.ru|https://regulation.gov.ru/projects/173933": "2026-12-16T08:16:02.399552+00:00",
 "regulation.gov.ru|https://regulation.gov.ru/projects/173932": "2026-12-16T08:16:02.399554+00:00",
-"regulation.gov.ru|https://regulation.gov.ru/projects/173931": "2026-12-16T08:16:02.399557+00:00"
+"regulation.gov.ru|https://regulation.gov.ru/projects/173931": "2026-12-16T08:16:02.399557+00:00",
+"regulation.gov.ru|https://regulation.gov.ru/projects/173939": "2026-12-16T10:09:43.331594+00:00",
+"regulation.gov.ru|https://regulation.gov.ru/projects/173938": "2026-12-16T10:09:43.331614+00:00",
+"regulation.gov.ru|https://regulation.gov.ru/projects/173937": "2026-12-16T10:09:43.331618+00:00"
 },
 "acts": [
-{
-"key": "regulation.gov.ru|https://regulation.gov.ru/projects/173714",
-"title": "О внесении изменений в классификатор видов разрешенного использования земельных участков, утвержденный приказом Федеральной службы государственной регистрации, кадастра и картографии от 10 ноября 2020 г. № П/0412",
-"url": "https://regulation.gov.ru/projects/173714",
-"source": "regulation.gov.ru",
-"level": "federal",
-"kind": "\"Проект ведомственного акта\"",
-"date": "09.12.2026",
-"extra": "разработчик: \"Обыденникова Елизавета Андреевна\"",
-"first_seen": "2026-12-09T09:23:16.854423+00:00"
-},
 {
 "key": "regulation.gov.ru|https://regulation.gov.ru/projects/173746",
 "title": "О признании утратившим силу приказа Федеральной службы по надзору в сфере транспорта от 24 мая 2022 г. № ВБ-266фс «Об аттестации экспертов, привлекаемых Федеральной службой по надзору в сфере транспорта и ее территориальными органами к осуществлению экспертизы в целях федерального государственного контроля (надзора)»                   и внесенных в него изменений",
@@ -1533,6 +1525,17 @@
 "date": "14.12.2026",
 "extra": "",
 "first_seen": "2026-12-15T23:02:38.078823+00:00"
+},
+{
+"key": "regulation.gov.ru|https://regulation.gov.ru/projects/173937",
+"title": "О внесении изменений в приложение к приказу ФАС России от 30 декабря 2025 г. № 1224/25 «Об утверждении тарифов на услуги по транспортировке газа по газораспределительным сетям для газораспределительных организаций, являющихся исполнителями, соисполнителями или участниками региональных и межрегиональных программ газификации жилищно-коммунального хозяйства, промышленных и иных организаций»",
+"url": "https://regulation.gov.ru/projects/173937",
+"source": "regulation.gov.ru",
+"level": "federal",
+"kind": "\"Проект ведомственного акта\"",
+"date": "16.12.2026",
+"extra": "разработчик: \"БАДМАЕВ ВИКТОР\"",
+"first_seen": "2026-12-16T10:09:43.331620+00:00"
 }
 ],
 "bootstrapped": [
@@ -1553,7 +1556,8 @@
 "ФАУ ФЦС|https://faufcc.ru/press-tsentr/novosti/vladimir-kalinkin-rasskazal-o-rossiiskom-opyte-tekhnicheskogo-regulirovaniia-i-vnedreniia-novykh-tekhnologii-i-materialov-v-stroitelstve",
 "regulation.gov.ru|https://regulation.gov.ru/projects/173627",
 "regulation.gov.ru|https://regulation.gov.ru/projects/173714",
-"ФАУ ФЦС|https://faufcc.ru/press-tsentr/novosti/ministr-stroitelstva-i-zhkkh-rf-irek-faizullin-pozdravliaet-s-dnem-konstitutsii"
+"ФАУ ФЦС|https://faufcc.ru/press-tsentr/novosti/ministr-stroitelstva-i-zhkkh-rf-irek-faizullin-pozdravliaet-s-dnem-konstitutsii",
+"regulation.gov.ru|https://regulation.gov.ru/projects/173937"
 ],
 "subscribers": {
 "1096158889": {
