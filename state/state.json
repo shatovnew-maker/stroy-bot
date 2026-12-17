@@ -1486,7 +1486,13 @@
 "n|застройщиковосвободилиотуплатыпаевогоучастиязакономорыбномхозяйствесудвкиевеобратилсяввс": "2026-12-16T22:26:31.688167+00:00",
 "n|минстройдобавил57юкомпаниювсписокпризнаваемыхиностранныхлицензий": "2026-12-16T22:26:31.688177+00:00",
 "n|какиззановогозаконарязанцынемогутпостроитьдомвзонахподтопленияпубликацииза08092026": "2026-12-16T22:26:31.688183+00:00",
-"n|пленумверховногосудапринял4постановленияпоэкологическимпреступлениямдолевомустроительствуи": "2026-12-16T22:26:31.688193+00:00"
+"n|пленумверховногосудапринял4постановленияпоэкологическимпреступлениямдолевомустроительствуи": "2026-12-16T22:26:31.688193+00:00",
+"regulation.gov.ru|https://regulation.gov.ru/projects/174002": "2026-12-17T08:14:58.883276+00:00",
+"regulation.gov.ru|https://regulation.gov.ru/projects/173998": "2026-12-17T08:14:58.883297+00:00",
+"regulation.gov.ru|https://regulation.gov.ru/projects/173997": "2026-12-17T08:14:58.883301+00:00",
+"regulation.gov.ru|https://regulation.gov.ru/projects/173996": "2026-12-17T08:14:58.883303+00:00",
+"regulation.gov.ru|https://regulation.gov.ru/projects/173995": "2026-12-17T08:14:58.883312+00:00",
+"ФАУ ФЦС|https://faufcc.ru/press-tsentr/novosti/na-zasedanii-komissii-po-ekonomicheskim-voprosam-pri-ekonomicheskom-sovete-sng-obsudili-voprosy-tekhnicheskogo-regulirovaniia-v-stroitelstve": "2026-12-17T08:14:58.883466+00:00"
 },
 "acts": [
 {
@@ -1642,6 +1648,28 @@
 "date": "15.12.2026",
 "extra": "",
 "first_seen": "2026-12-16T22:25:56.923988+00:00"
+},
+{
+"key": "regulation.gov.ru|https://regulation.gov.ru/projects/173996",
+"title": "Об утверждении Административного регламента\nМинистерства сельского хозяйства Российской Федерации по предоставлению государственной услуги «Признание земель или земельного участка виноградопригодными землями»",
+"url": "https://regulation.gov.ru/projects/173996",
+"source": "regulation.gov.ru",
+"level": "federal",
+"kind": "\"Проект ведомственного акта\"",
+"date": "17.12.2026",
+"extra": "разработчик: \"Смолина Ольга Сергеевна\"",
+"first_seen": "2026-12-17T08:14:58.883309+00:00"
+},
+{
+"key": "ФАУ ФЦС|https://faufcc.ru/press-tsentr/novosti/na-zasedanii-komissii-po-ekonomicheskim-voprosam-pri-ekonomicheskom-sovete-sng-obsudili-voprosy-tekhnicheskogo-regulirovaniia-v-stroitelstve",
+"title": "На заседании Комиссии по экономическим вопросам при Экономическом совете СНГ обсудили вопросы технического регулирования в строительстве",
+"url": "https://faufcc.ru/press-tsentr/novosti/na-zasedanii-komissii-po-ekonomicheskim-voprosam-pri-ekonomicheskom-sovete-sng-obsudili-voprosy-tekhnicheskogo-regulirovaniia-v-stroitelstve",
+"source": "ФАУ ФЦС",
+"level": "federal",
+"kind": "новость",
+"date": "15.12.2026",
+"extra": "",
+"first_seen": "2026-12-17T08:14:58.883469+00:00"
 }
 ],
 "bootstrapped": [
@@ -1663,7 +1691,9 @@
 "regulation.gov.ru|https://regulation.gov.ru/projects/173627",
 "regulation.gov.ru|https://regulation.gov.ru/projects/173714",
 "ФАУ ФЦС|https://faufcc.ru/press-tsentr/novosti/ministr-stroitelstva-i-zhkkh-rf-irek-faizullin-pozdravliaet-s-dnem-konstitutsii",
-"regulation.gov.ru|https://regulation.gov.ru/projects/173937"
+"regulation.gov.ru|https://regulation.gov.ru/projects/173937",
+"regulation.gov.ru|https://regulation.gov.ru/projects/173996",
+"ФАУ ФЦС|https://faufcc.ru/press-tsentr/novosti/na-zasedanii-komissii-po-ekonomicheskim-voprosam-pri-ekonomicheskom-sovete-sng-obsudili-voprosy-tekhnicheskogo-regulirovaniia-v-stroitelstve"
 ],
 "subscribers": {
 "1096158889": {
