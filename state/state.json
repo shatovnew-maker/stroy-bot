@@ -1606,39 +1606,6 @@
 },
 "acts": [
 {
-"key": "regulation.gov.ru|https://regulation.gov.ru/projects/173836",
-"title": "О нормативе стоимости одного квадратного метра общей площади жилого помещения по Российской Федерации на первое полугодие 2027 года и средней рыночной стоимости одного квадратного метра общей площади жилого помещения по субъектам Российской Федерации на I квартал 2027 года",
-"url": "https://regulation.gov.ru/projects/173836",
-"source": "regulation.gov.ru",
-"level": "federal",
-"kind": "\"Проект ведомственного акта\"",
-"date": "11.12.2026",
-"extra": "разработчик: \"Кулиев Ильгар Афис оглы\"",
-"first_seen": "2026-12-11T22:57:02.825660+00:00"
-},
-{
-"key": "regulation.gov.ru|https://regulation.gov.ru/projects/173823",
-"title": "Субсидии российским организациям на возмещение части затрат на приобретение (строительство) новых гражданских судов взамен судов, сданных на утилизацию",
-"url": "https://regulation.gov.ru/projects/173823",
-"source": "regulation.gov.ru",
-"level": "federal",
-"kind": "\"Проект решения о порядке предоставления субсидии\"",
-"date": "11.12.2026",
-"extra": "разработчик: \"Мунчинова Буйнта Юрьевна\"",
-"first_seen": "2026-12-11T22:57:02.825695+00:00"
-},
-{
-"key": "ФАУ ФЦС|https://faufcc.ru/press-tsentr/novosti/vladimir-putin-rossiia-ne-prosto-stroit-stantsii-ona-sozdaet-tseluiu-vysokotekhnologichnuiu-otrasl",
-"title": "Владимир Путин: «Россия не просто строит станции, она создает целую высокотехнологичную отрасль»",
-"url": "https://faufcc.ru/press-tsentr/novosti/vladimir-putin-rossiia-ne-prosto-stroit-stantsii-ona-sozdaet-tseluiu-vysokotekhnologichnuiu-otrasl",
-"source": "ФАУ ФЦС",
-"level": "federal",
-"kind": "новость",
-"date": "10.12.2026",
-"extra": "",
-"first_seen": "2026-12-11T22:57:02.825922+00:00"
-},
-{
 "key": "ФАУ ФЦС|https://faufcc.ru/press-tsentr/novosti/ministr-stroitelstva-i-zhkkh-rf-irek-faizullin-pozdravliaet-s-dnem-konstitutsii",
 "title": "Министр строительства и ЖКХ РФ Ирек Файзуллин поздравляет с Днем конституции:",
 "url": "https://faufcc.ru/press-tsentr/novosti/ministr-stroitelstva-i-zhkkh-rf-irek-faizullin-pozdravliaet-s-dnem-konstitutsii",
