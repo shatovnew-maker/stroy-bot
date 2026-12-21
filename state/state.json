@@ -1629,20 +1629,16 @@
 "n|сенаторыотсахалинапредложилипересмотретьусловияльготнойипотеки": "2026-12-21T00:53:45.088581+00:00",
 "n|надальнемвостокеиварктикевзялильготнуюипотекуна12трлнрублей": "2026-12-21T00:53:45.088586+00:00",
 "n|поднятьлимитыидобавитьчетырепоселкасенаторотсахалинапредложилизменениявдвипотеку": "2026-12-21T00:53:45.088611+00:00",
-"n|бюджетякутиина2027годвпервыезакрываетполнуюпотребностьпосубсидиямжкх563млрдрублей": "2026-12-21T00:53:45.088622+00:00"
+"n|бюджетякутиина2027годвпервыезакрываетполнуюпотребностьпосубсидиямжкх563млрдрублей": "2026-12-21T00:53:45.088622+00:00",
+"regulation.gov.ru|https://regulation.gov.ru/projects/174071": "2026-12-21T10:52:21.203307+00:00",
+"regulation.gov.ru|https://regulation.gov.ru/projects/174070": "2026-12-21T10:52:21.203330+00:00",
+"regulation.gov.ru|https://regulation.gov.ru/projects/174069": "2026-12-21T10:52:21.203334+00:00",
+"regulation.gov.ru|https://regulation.gov.ru/projects/174068": "2026-12-21T10:52:21.203337+00:00",
+"regulation.gov.ru|https://regulation.gov.ru/projects/174065": "2026-12-21T10:52:21.203340+00:00",
+"regulation.gov.ru|https://regulation.gov.ru/projects/174063": "2026-12-21T10:52:21.203343+00:00",
+"ФАУ ФЦС|https://faufcc.ru/press-tsentr/novosti/v-fau-ftss-obnovili-klassifikator-stroitelnoi-informatsii": "2026-12-21T10:52:21.203565+00:00"
 },
 "acts": [
-{
-"key": "ФАУ ФЦС|https://faufcc.ru/press-tsentr/novosti/ministr-stroitelstva-i-zhkkh-rf-irek-faizullin-pozdravliaet-s-dnem-konstitutsii",
-"title": "Министр строительства и ЖКХ РФ Ирек Файзуллин поздравляет с Днем конституции:",
-"url": "https://faufcc.ru/press-tsentr/novosti/ministr-stroitelstva-i-zhkkh-rf-irek-faizullin-pozdravliaet-s-dnem-konstitutsii",
-"source": "ФАУ ФЦС",
-"level": "federal",
-"kind": "новость",
-"date": "11.12.2026",
-"extra": "",
-"first_seen": "2026-12-14T07:21:59.696681+00:00"
-},
 {
 "key": "regulation.gov.ru|https://regulation.gov.ru/projects/173877",
 "title": "О внесении изменений в постановление Правительства Российской Федерации от 24 декабря 2021 г. № 2439",
@@ -1774,6 +1770,17 @@
 "date": "16.12.2026",
 "extra": "",
 "first_seen": "2026-12-17T22:24:54.376736+00:00"
+},
+{
+"key": "ФАУ ФЦС|https://faufcc.ru/press-tsentr/novosti/v-fau-ftss-obnovili-klassifikator-stroitelnoi-informatsii",
+"title": "В ФАУ «ФЦС» обновили классификатор строительной информации",
+"url": "https://faufcc.ru/press-tsentr/novosti/v-fau-ftss-obnovili-klassifikator-stroitelnoi-informatsii",
+"source": "ФАУ ФЦС",
+"level": "federal",
+"kind": "новость",
+"date": "20.12.2026",
+"extra": "",
+"first_seen": "2026-12-21T10:52:21.203571+00:00"
 }
 ],
 "bootstrapped": [
@@ -1797,7 +1804,8 @@
 "ФАУ ФЦС|https://faufcc.ru/press-tsentr/novosti/ministr-stroitelstva-i-zhkkh-rf-irek-faizullin-pozdravliaet-s-dnem-konstitutsii",
 "regulation.gov.ru|https://regulation.gov.ru/projects/173937",
 "regulation.gov.ru|https://regulation.gov.ru/projects/173996",
-"ФАУ ФЦС|https://faufcc.ru/press-tsentr/novosti/na-zasedanii-komissii-po-ekonomicheskim-voprosam-pri-ekonomicheskom-sovete-sng-obsudili-voprosy-tekhnicheskogo-regulirovaniia-v-stroitelstve"
+"ФАУ ФЦС|https://faufcc.ru/press-tsentr/novosti/na-zasedanii-komissii-po-ekonomicheskim-voprosam-pri-ekonomicheskom-sovete-sng-obsudili-voprosy-tekhnicheskogo-regulirovaniia-v-stroitelstve",
+"ФАУ ФЦС|https://faufcc.ru/press-tsentr/novosti/v-fau-ftss-obnovili-klassifikator-stroitelnoi-informatsii"
 ],
 "subscribers": {
 "1096158889": {
