@@ -1758,20 +1758,22 @@
 "n|госдумапродлилазастройщикамотсрочкуповыплатенеустоекдо2029го": "2026-12-23T01:57:08.981226+00:00",
 "n|рыбныйзаконосвободилзастройщикаполтавыотдолгав36млнгрн": "2026-12-23T01:57:08.981232+00:00",
 "n|госдумапринялазаконосниженииответственностизастройщиковпереддольщиками": "2026-12-23T01:57:08.981240+00:00",
-"n|малоэтажнаязастройкапочему4и5этажейподчиняютсяразнымнормам": "2026-12-23T01:57:08.981247+00:00"
+"n|малоэтажнаязастройкапочему4и5этажейподчиняютсяразнымнормам": "2026-12-23T01:57:08.981247+00:00",
+"regulation.gov.ru|https://regulation.gov.ru/projects/174150": "2026-12-23T12:28:02.292581+00:00",
+"regulation.gov.ru|https://regulation.gov.ru/projects/174149": "2026-12-23T12:28:02.292599+00:00",
+"regulation.gov.ru|https://regulation.gov.ru/projects/174148": "2026-12-23T12:28:02.292608+00:00",
+"regulation.gov.ru|https://regulation.gov.ru/projects/174147": "2026-12-23T12:28:02.292611+00:00",
+"regulation.gov.ru|https://regulation.gov.ru/projects/174145": "2026-12-23T12:28:02.292614+00:00",
+"regulation.gov.ru|https://regulation.gov.ru/projects/174144": "2026-12-23T12:28:02.292617+00:00",
+"regulation.gov.ru|https://regulation.gov.ru/projects/174143": "2026-12-23T12:28:02.292623+00:00",
+"regulation.gov.ru|https://regulation.gov.ru/projects/174142": "2026-12-23T12:28:02.292625+00:00",
+"regulation.gov.ru|https://regulation.gov.ru/projects/174141": "2026-12-23T12:28:02.292628+00:00",
+"regulation.gov.ru|https://regulation.gov.ru/projects/174140": "2026-12-23T12:28:02.292631+00:00",
+"regulation.gov.ru|https://regulation.gov.ru/projects/174138": "2026-12-23T12:28:02.292633+00:00",
+"regulation.gov.ru|https://regulation.gov.ru/projects/174137": "2026-12-23T12:28:02.292637+00:00",
+"regulation.gov.ru|https://regulation.gov.ru/projects/174103": "2026-12-23T12:28:02.292651+00:00"
 },
 "acts": [
-{
-"key": "regulation.gov.ru|https://regulation.gov.ru/projects/173937",
-"title": "О внесении изменений в приложение к приказу ФАС России от 30 декабря 2025 г. № 1224/25 «Об утверждении тарифов на услуги по транспортировке газа по газораспределительным сетям для газораспределительных организаций, являющихся исполнителями, соисполнителями или участниками региональных и межрегиональных программ газификации жилищно-коммунального хозяйства, промышленных и иных организаций»",
-"url": "https://regulation.gov.ru/projects/173937",
-"source": "regulation.gov.ru",
-"level": "federal",
-"kind": "\"Проект ведомственного акта\"",
-"date": "16.12.2026",
-"extra": "разработчик: \"БАДМАЕВ ВИКТОР\"",
-"first_seen": "2026-12-16T10:09:43.331620+00:00"
-},
 {
 "key": "regulation.gov.ru|https://regulation.gov.ru/projects/173989",
 "title": "Об утверждении профессионального стандарта «Специалист по строительству особо опасных, технически сложных и уникальных объектов капитального строительства»",
@@ -1892,6 +1894,17 @@
 "date": "21.12.2026",
 "extra": "разработчик: \"Стуканов Николай Михайлович\"",
 "first_seen": "2026-12-22T03:58:27.703788+00:00"
+},
+{
+"key": "regulation.gov.ru|https://regulation.gov.ru/projects/174149",
+"title": "Проект приказа Ростехнадзора \"Об утверждении Административного регламента Федеральной службы по экологическому, технологическому и атомному надзору по предоставлению государственной услуги \"Аттестация физических лиц на право проведения строительного контроля в процессе строительства, реконструкции и капитального ремонта объектов Донецкой Народной Республики, Луганской Народной Республики, Запорожской области и Херсонской области\"",
+"url": "https://regulation.gov.ru/projects/174149",
+"source": "regulation.gov.ru",
+"level": "federal",
+"kind": "\"Проект ведомственного акта\"",
+"date": "23.12.2026",
+"extra": "разработчик: \"Шелаков Николай Валентинович\"",
+"first_seen": "2026-12-23T12:28:02.292603+00:00"
 }
 ],
 "bootstrapped": [
@@ -1918,7 +1931,8 @@
 "ФАУ ФЦС|https://faufcc.ru/press-tsentr/novosti/na-zasedanii-komissii-po-ekonomicheskim-voprosam-pri-ekonomicheskom-sovete-sng-obsudili-voprosy-tekhnicheskogo-regulirovaniia-v-stroitelstve",
 "ФАУ ФЦС|https://faufcc.ru/press-tsentr/novosti/v-fau-ftss-obnovili-klassifikator-stroitelnoi-informatsii",
 "regulation.gov.ru|https://regulation.gov.ru/projects/174078",
-"regulation.gov.ru|https://regulation.gov.ru/projects/174077"
+"regulation.gov.ru|https://regulation.gov.ru/projects/174077",
+"regulation.gov.ru|https://regulation.gov.ru/projects/174149"
 ],
 "subscribers": {
 "1096158889": {
