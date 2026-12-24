@@ -1816,31 +1816,22 @@
 "n|вроссиипредложилиизменитьправиластроительстваиработыцодов": "2026-12-24T02:12:06.037736+00:00",
 "n|госдумаснялазапретнастроительстводомоввзонахзатопленияиподтопления": "2026-12-24T02:12:06.037741+00:00",
 "n|правительствочувашииодобрилорешенияпопроблемнымижсновыммерамсоцподдержкиитрёхлетнейинвестп": "2026-12-24T02:12:06.037747+00:00",
-"n|градостроительныйкодексскорректируютвчастинадзора": "2026-12-24T02:12:06.037753+00:00"
+"n|градостроительныйкодексскорректируютвчастинадзора": "2026-12-24T02:12:06.037753+00:00",
+"regulation.gov.ru|https://regulation.gov.ru/projects/174184": "2026-12-24T12:36:12.415662+00:00",
+"regulation.gov.ru|https://regulation.gov.ru/projects/174182": "2026-12-24T12:36:12.415686+00:00",
+"regulation.gov.ru|https://regulation.gov.ru/projects/174181": "2026-12-24T12:36:12.415689+00:00",
+"regulation.gov.ru|https://regulation.gov.ru/projects/174180": "2026-12-24T12:36:12.415693+00:00",
+"regulation.gov.ru|https://regulation.gov.ru/projects/174179": "2026-12-24T12:36:12.415696+00:00",
+"regulation.gov.ru|https://regulation.gov.ru/projects/174177": "2026-12-24T12:36:12.415699+00:00",
+"regulation.gov.ru|https://regulation.gov.ru/projects/174176": "2026-12-24T12:36:12.415702+00:00",
+"regulation.gov.ru|https://regulation.gov.ru/projects/174175": "2026-12-24T12:36:12.415705+00:00",
+"regulation.gov.ru|https://regulation.gov.ru/projects/174174": "2026-12-24T12:36:12.415707+00:00",
+"regulation.gov.ru|https://regulation.gov.ru/projects/174173": "2026-12-24T12:36:12.415711+00:00",
+"regulation.gov.ru|https://regulation.gov.ru/projects/174171": "2026-12-24T12:36:12.415714+00:00",
+"regulation.gov.ru|https://regulation.gov.ru/projects/174169": "2026-12-24T12:36:12.415717+00:00",
+"regulation.gov.ru|https://regulation.gov.ru/projects/174156": "2026-12-24T12:36:12.415725+00:00"
 },
 "acts": [
-{
-"key": "regulation.gov.ru|https://regulation.gov.ru/projects/173996",
-"title": "Об утверждении Административного регламента\nМинистерства сельского хозяйства Российской Федерации по предоставлению государственной услуги «Признание земель или земельного участка виноградопригодными землями»",
-"url": "https://regulation.gov.ru/projects/173996",
-"source": "regulation.gov.ru",
-"level": "federal",
-"kind": "\"Проект ведомственного акта\"",
-"date": "17.12.2026",
-"extra": "разработчик: \"Смолина Ольга Сергеевна\"",
-"first_seen": "2026-12-17T08:14:58.883309+00:00"
-},
-{
-"key": "ФАУ ФЦС|https://faufcc.ru/press-tsentr/novosti/na-zasedanii-komissii-po-ekonomicheskim-voprosam-pri-ekonomicheskom-sovete-sng-obsudili-voprosy-tekhnicheskogo-regulirovaniia-v-stroitelstve",
-"title": "На заседании Комиссии по экономическим вопросам при Экономическом совете СНГ обсудили вопросы технического регулирования в строительстве",
-"url": "https://faufcc.ru/press-tsentr/novosti/na-zasedanii-komissii-po-ekonomicheskim-voprosam-pri-ekonomicheskom-sovete-sng-obsudili-voprosy-tekhnicheskogo-regulirovaniia-v-stroitelstve",
-"source": "ФАУ ФЦС",
-"level": "federal",
-"kind": "новость",
-"date": "15.12.2026",
-"extra": "",
-"first_seen": "2026-12-17T08:14:58.883469+00:00"
-},
 {
 "key": "regulation.gov.ru|https://regulation.gov.ru/projects/174020",
 "title": "Проект приказа Ростехнадзора \"Об утверждении Административного регламента Федеральной службы по экологическому, технологическому и атомному надзору по предоставлению государственной услуги \"Аттестация физических лиц на право проведения строительного контроля в процессе строительства, реконструкции и капитального ремонта объектов Донецкой Народной Республики, Луганской Народной Республики, Запорожской области и Херсонской области\"",
@@ -1917,6 +1908,17 @@
 "date": "23.12.2026",
 "extra": "разработчик: \"Шелаков Николай Валентинович\"",
 "first_seen": "2026-12-23T12:28:02.292603+00:00"
+},
+{
+"key": "regulation.gov.ru|https://regulation.gov.ru/projects/174184",
+"title": "О внесении изменения в пункт 1 Порядка выделения \nвоенным следственным органам Следственного комитета\nРоссийской Федерации жилых помещений специализированного жилищного фонда Министерства обороны Российской Федерации, утвержденного приказом\nМинистра обороны Российской Федерации \nи Следственного комитета Российской Федерации \nот 17 июля 2019 г. № 392/75",
+"url": "https://regulation.gov.ru/projects/174184",
+"source": "regulation.gov.ru",
+"level": "federal",
+"kind": "\"Проект ведомственного акта\"",
+"date": "24.12.2026",
+"extra": "разработчик: \"Кадомская   Алена Вячеславовна\"",
+"first_seen": "2026-12-24T12:36:12.415681+00:00"
 }
 ],
 "bootstrapped": [
@@ -1944,7 +1946,8 @@
 "ФАУ ФЦС|https://faufcc.ru/press-tsentr/novosti/v-fau-ftss-obnovili-klassifikator-stroitelnoi-informatsii",
 "regulation.gov.ru|https://regulation.gov.ru/projects/174078",
 "regulation.gov.ru|https://regulation.gov.ru/projects/174077",
-"regulation.gov.ru|https://regulation.gov.ru/projects/174149"
+"regulation.gov.ru|https://regulation.gov.ru/projects/174149",
+"regulation.gov.ru|https://regulation.gov.ru/projects/174184"
 ],
 "subscribers": {
 "1096158889": {
