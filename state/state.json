@@ -1978,20 +1978,24 @@
 "n|наямалев2026годусохраниливысокиетемпыжилищногостроительства": "2026-12-28T01:56:28.285956+00:00",
 "n|вгосдумехотятсоздатьгоскомпаниюдлястроительствадоступногожилья": "2026-12-28T01:56:28.285966+00:00",
 "n|устойчивостьзастройщикаглавныйинтересдольщикаочемновыйзакон338979оценки": "2026-12-28T01:56:28.285975+00:00",
-"n|ргрсчитаетчтозаконпредоставляющийзастройщикамотсрочкуповыплатенеустоекнужноизменить": "2026-12-28T01:56:28.285986+00:00"
+"n|ргрсчитаетчтозаконпредоставляющийзастройщикамотсрочкуповыплатенеустоекнужноизменить": "2026-12-28T01:56:28.285986+00:00",
+"regulation.gov.ru|https://regulation.gov.ru/projects/174270": "2026-12-28T11:51:24.533167+00:00",
+"regulation.gov.ru|https://regulation.gov.ru/projects/174268": "2026-12-28T11:51:24.533195+00:00",
+"regulation.gov.ru|https://regulation.gov.ru/projects/174267": "2026-12-28T11:51:24.533199+00:00",
+"regulation.gov.ru|https://regulation.gov.ru/projects/174266": "2026-12-28T11:51:24.533202+00:00",
+"regulation.gov.ru|https://regulation.gov.ru/projects/174265": "2026-12-28T11:51:24.533207+00:00",
+"regulation.gov.ru|https://regulation.gov.ru/projects/174264": "2026-12-28T11:51:24.533210+00:00",
+"regulation.gov.ru|https://regulation.gov.ru/projects/174263": "2026-12-28T11:51:24.533212+00:00",
+"regulation.gov.ru|https://regulation.gov.ru/projects/174262": "2026-12-28T11:51:24.533215+00:00",
+"regulation.gov.ru|https://regulation.gov.ru/projects/174261": "2026-12-28T11:51:24.533217+00:00",
+"regulation.gov.ru|https://regulation.gov.ru/projects/174260": "2026-12-28T11:51:24.533218+00:00",
+"regulation.gov.ru|https://regulation.gov.ru/projects/174258": "2026-12-28T11:51:24.533221+00:00",
+"regulation.gov.ru|https://regulation.gov.ru/projects/174257": "2026-12-28T11:51:24.533222+00:00",
+"regulation.gov.ru|https://regulation.gov.ru/projects/174255": "2026-12-28T11:51:24.533224+00:00",
+"regulation.gov.ru|https://regulation.gov.ru/projects/174224": "2026-12-28T11:51:24.533238+00:00",
+"ФАУ ФЦС|https://faufcc.ru/press-tsentr/novosti/putin-poruchil-napravliat-ne-menee-5-raskhodov-gosprogramm-na-plany-dfo-i-arktiki": "2026-12-28T11:51:24.533411+00:00"
 },
 "acts": [
-{
-"key": "ФАУ ФЦС|https://faufcc.ru/press-tsentr/novosti/v-fau-ftss-obnovili-klassifikator-stroitelnoi-informatsii",
-"title": "В ФАУ «ФЦС» обновили классификатор строительной информации",
-"url": "https://faufcc.ru/press-tsentr/novosti/v-fau-ftss-obnovili-klassifikator-stroitelnoi-informatsii",
-"source": "ФАУ ФЦС",
-"level": "federal",
-"kind": "новость",
-"date": "20.12.2026",
-"extra": "",
-"first_seen": "2026-12-21T10:52:21.203571+00:00"
-},
 {
 "key": "ФАУ ФЦС|https://faufcc.ru/press-tsentr/novosti/sostoialsia-finalnyi-ochnyi-tur-gosligi-2026-po-shakhmatam",
 "title": "Состоялся финальный очный тур Гослиги–2026 по шахматам",
