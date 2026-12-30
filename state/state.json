@@ -2110,20 +2110,30 @@
 "n|депутатпахомовпредложилпринятьновыйзаконобархитектурнойдеятельности": "2026-12-30T02:23:41.008551+00:00",
 "n|росреестрпредложилвозмещатьзастройщикамубыткиприизмененииправилзастройки": "2026-12-30T02:23:41.008556+00:00",
 "n|сначалаключипотомнеустойкачтопоправкивзаконодолевомстроительствеменяютдлядольщиковидляотра": "2026-12-30T02:23:41.008562+00:00",
-"n|изменениявстроительномзаконодательствес21по27декабрядайджестерз": "2026-12-30T02:23:41.008569+00:00"
+"n|изменениявстроительномзаконодательствес21по27декабрядайджестерз": "2026-12-30T02:23:41.008569+00:00",
+"regulation.gov.ru|https://regulation.gov.ru/projects/174370": "2026-12-30T12:56:53.101162+00:00",
+"regulation.gov.ru|https://regulation.gov.ru/projects/174368": "2026-12-30T12:56:53.101183+00:00",
+"regulation.gov.ru|https://regulation.gov.ru/projects/174367": "2026-12-30T12:56:53.101190+00:00",
+"regulation.gov.ru|https://regulation.gov.ru/projects/174365": "2026-12-30T12:56:53.101193+00:00",
+"regulation.gov.ru|https://regulation.gov.ru/projects/174362": "2026-12-30T12:56:53.101195+00:00",
+"regulation.gov.ru|https://regulation.gov.ru/projects/174360": "2026-12-30T12:56:53.101199+00:00",
+"regulation.gov.ru|https://regulation.gov.ru/projects/174355": "2026-12-30T12:56:53.101203+00:00",
+"regulation.gov.ru|https://regulation.gov.ru/projects/174354": "2026-12-30T12:56:53.101205+00:00",
+"regulation.gov.ru|https://regulation.gov.ru/projects/174353": "2026-12-30T12:56:53.101208+00:00",
+"regulation.gov.ru|https://regulation.gov.ru/projects/174350": "2026-12-30T12:56:53.101210+00:00",
+"regulation.gov.ru|https://regulation.gov.ru/projects/174349": "2026-12-30T12:56:53.101213+00:00",
+"regulation.gov.ru|https://regulation.gov.ru/projects/174348": "2026-12-30T12:56:53.101215+00:00",
+"regulation.gov.ru|https://regulation.gov.ru/projects/174347": "2026-12-30T12:56:53.101217+00:00",
+"regulation.gov.ru|https://regulation.gov.ru/projects/174346": "2026-12-30T12:56:53.101219+00:00",
+"regulation.gov.ru|https://regulation.gov.ru/projects/174345": "2026-12-30T12:56:53.101222+00:00",
+"regulation.gov.ru|https://regulation.gov.ru/projects/174344": "2026-12-30T12:56:53.101223+00:00",
+"regulation.gov.ru|https://regulation.gov.ru/projects/174343": "2026-12-30T12:56:53.101226+00:00",
+"regulation.gov.ru|https://regulation.gov.ru/projects/174342": "2026-12-30T12:56:53.101227+00:00",
+"regulation.gov.ru|https://regulation.gov.ru/projects/174341": "2026-12-30T12:56:53.101229+00:00",
+"regulation.gov.ru|https://regulation.gov.ru/projects/174339": "2026-12-30T12:56:53.101232+00:00",
+"ФАУ ФЦС|https://faufcc.ru/press-tsentr/novosti/s-nastupaiushchim-2027-godom-uvazhaemye-kollegi-dorogie-druzia": "2026-12-30T12:56:53.101387+00:00"
 },
 "acts": [
-{
-"key": "regulation.gov.ru|https://regulation.gov.ru/projects/174149",
-"title": "Проект приказа Ростехнадзора \"Об утверждении Административного регламента Федеральной службы по экологическому, технологическому и атомному надзору по предоставлению государственной услуги \"Аттестация физических лиц на право проведения строительного контроля в процессе строительства, реконструкции и капитального ремонта объектов Донецкой Народной Республики, Луганской Народной Республики, Запорожской области и Херсонской области\"",
-"url": "https://regulation.gov.ru/projects/174149",
-"source": "regulation.gov.ru",
-"level": "federal",
-"kind": "\"Проект ведомственного акта\"",
-"date": "23.12.2026",
-"extra": "разработчик: \"Шелаков Николай Валентинович\"",
-"first_seen": "2026-12-23T12:28:02.292603+00:00"
-},
 {
 "key": "regulation.gov.ru|https://regulation.gov.ru/projects/174184",
 "title": "О внесении изменения в пункт 1 Порядка выделения \nвоенным следственным органам Следственного комитета\nРоссийской Федерации жилых помещений специализированного жилищного фонда Министерства обороны Российской Федерации, утвержденного приказом\nМинистра обороны Российской Федерации \nи Следственного комитета Российской Федерации \nот 17 июля 2019 г. № 392/75",
@@ -2310,6 +2320,61 @@
 "date": "29.12.2026",
 "extra": "",
 "first_seen": "2026-12-30T02:23:03.966594+00:00"
+},
+{
+"key": "regulation.gov.ru|https://regulation.gov.ru/projects/174368",
+"title": "О внесении изменений в постановление Правительства \nРоссийской Федерации от 22 декабря 2023 г. № 2255",
+"url": "https://regulation.gov.ru/projects/174368",
+"source": "regulation.gov.ru",
+"level": "federal",
+"kind": "проект акта",
+"date": "30.12.2026",
+"extra": "",
+"first_seen": "2026-12-30T12:56:53.101186+00:00"
+},
+{
+"key": "regulation.gov.ru|https://regulation.gov.ru/projects/174362",
+"title": "О внесении изменений в Градостроительный кодекс Российской Федерации",
+"url": "https://regulation.gov.ru/projects/174362",
+"source": "regulation.gov.ru",
+"level": "federal",
+"kind": "проект акта",
+"date": "30.12.2026",
+"extra": "",
+"first_seen": "2026-12-30T12:56:53.101196+00:00"
+},
+{
+"key": "regulation.gov.ru|https://regulation.gov.ru/projects/174360",
+"title": "О внесении изменения в часть 8 статьи 67 Градостроительного кодекса Российской Федерации",
+"url": "https://regulation.gov.ru/projects/174360",
+"source": "regulation.gov.ru",
+"level": "federal",
+"kind": "проект акта",
+"date": "30.12.2026",
+"extra": "",
+"first_seen": "2026-12-30T12:56:53.101200+00:00"
+},
+{
+"key": "regulation.gov.ru|https://regulation.gov.ru/projects/174350",
+"title": "О внесении изменений в Федеральный закон «Об основах туристской деятельности в Российской Федерации», отдельные законодательные акты Российской Федерации \nи признании утратившими силу отдельных законодательных актов (отдельного положения законодательного акта) Российской Федерации",
+"url": "https://regulation.gov.ru/projects/174350",
+"source": "regulation.gov.ru",
+"level": "federal",
+"kind": "проект акта",
+"date": "30.12.2026",
+"extra": "",
+"first_seen": "2026-12-30T12:56:53.101211+00:00"
+},
+{
+"key": "ФАУ ФЦС|https://faufcc.ru/press-tsentr/novosti/s-nastupaiushchim-2027-godom-uvazhaemye-kollegi-dorogie-druzia",
+"title": "С наступающим 2027 годом!  Уважаемые коллеги, дорогие друзья!",
+"url": "https://faufcc.ru/press-tsentr/novosti/s-nastupaiushchim-2027-godom-uvazhaemye-kollegi-dorogie-druzia",
+"source": "ФАУ ФЦС",
+"level": "federal",
+"kind": "новость",
+"date": "29.12.2026",
+"extra": "",
+"first_seen": "2026-12-30T12:56:53.101389+00:00"
 }
 ],
 "bootstrapped": [
@@ -2342,7 +2407,12 @@
 "regulation.gov.ru|https://regulation.gov.ru/projects/174330",
 "regulation.gov.ru|https://regulation.gov.ru/projects/174328",
 "regulation.gov.ru|https://regulation.gov.ru/projects/174327",
-"regulation.gov.ru|https://regulation.gov.ru/projects/174323"
+"regulation.gov.ru|https://regulation.gov.ru/projects/174323",
+"regulation.gov.ru|https://regulation.gov.ru/projects/174368",
+"regulation.gov.ru|https://regulation.gov.ru/projects/174362",
+"regulation.gov.ru|https://regulation.gov.ru/projects/174360",
+"regulation.gov.ru|https://regulation.gov.ru/projects/174350",
+"ФАУ ФЦС|https://faufcc.ru/press-tsentr/novosti/s-nastupaiushchim-2027-godom-uvazhaemye-kollegi-dorogie-druzia"
 ],
 "subscribers": {
 "1096158889": {
